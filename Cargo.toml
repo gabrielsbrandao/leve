@@ -1,0 +1,7 @@
+[package]
+name = "leve"
+version = "0.1.0"
+edition = "2021"
+description = "Transmissão no Windows com o mínimo de custo de máquina"
+license = "MIT"
+publish = false

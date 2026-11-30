@@ -1,0 +1,14 @@
+---
+description: Limites de arquitetura do Leve
+alwaysApply: true
+---
+
+O Leve é um streamer nativo em Rust para Windows. O objetivo é gastar pouco CPU e GPU.
+
+- A captura entrega um quadro na GPU. Não copie pixels para a CPU para pré-visualizar ou compor.
+- O encode preferencial é de hardware, pela Media Foundation (NVENC, AMF ou Quick Sync). x264 só quando não houver encoder de hardware.
+- A interface não usa Electron, WebView nem um processo de navegador. Ela não bloqueia captura nem encode.
+- Não adicione o crate `windows` antes da fase 1 descrita em docs/roadmap.md.
+- Quando a arquitetura mudar, atualize docs/ no mesmo conjunto de alterações.
+- A fonte da verdade é o repositório. O Notion é espelho.
+- Não grave token, senha ou segredo em arquivo do repositório.
